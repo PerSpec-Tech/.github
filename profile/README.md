@@ -10,26 +10,28 @@ Perspec Technologies builds AI-powered tools for architecture, real estate and u
 
 ## Products
 
-### datum. — your compliance checker
+### SQFT, your specifications, quantities and finishes tool *(in pilot)*
+A material library for architects and interior designers in India. Compare materials by look and cost inside **SketchUp**, then get the BOQ in one click.
+
+[sqft-perspec.com](https://sqft-perspec.com)
+
+### Datum, your compliance checker *(public beta)*
 Checks a building against the bylaws while you design it, instead of at submission. Live inside **Revit** and **AutoCAD**, with a **web app** for IFC models and DXF drawings. Every result cites its clause and page, and says how much to change. Rules are compiled from the bylaw text with NVIDIA Nemotron on Nebius Token Factory and approved by an architect; a deterministic rule engine, not the AI, decides pass or fail. Live today for Pune (UDCPR 2020, NBC 2016).
 
-[Try it](https://datum.getperspec.com) · [Source](https://github.com/PerSpec-Tech/Datum-Compliance-Checker)
+[Try it for free](https://datum.getperspec.com) · [About Datum](https://www.getperspec.com/products/datum) · [Source](https://github.com/PerSpec-Tech/Datum-Compliance-Checker)
 
-### autoelec — electrical layouts *(in development)*
-A first pass at the electrical layout of an Indian home, straight from the AutoCAD floor plan. It places switchboards, lights, fans and power points by room, checks each room's lighting level against its lux range and re-checks the wiring as you edit, then writes the layout and board schedules back into the drawing. Every placement comes from an editable rule, the designer refines it in AutoCAD or the browser dashboard, and a licensed electrical engineer signs off.
+### Plexus, your electrical layout drafter *(in beta testing)*
+A first pass electrical layout for residential projects, straight from the **AutoCAD** floor plan. Plexus places switchboards, lights, fans and power points across every room in one pass and checks each room against a lighting level you set. You move, add and rewire points and the standard holds while you work, then the layout goes back into the drawing as blocks, tags, switching arcs and a board schedule. Every placement comes from an editable rule, and a licensed electrical engineer reviews and signs it off.
 
-### agent room — evacuation simulator *(open source)*
+[About Plexus](https://www.getperspec.com/products/plexus)
+
+### Agent Room, evacuation simulator *(open source)*
 See how people leave a building in an emergency, in the browser. Sketch a room, describe the scenario in plain language, and an LLM sorts the occupants into behavioural groups (children, staff, people with reduced mobility, people panicking) with research-backed movement parameters. They then evacuate in real time under Helbing's Social Force Model, and a density heatmap marks the choke points.
 
 [Source](https://github.com/PerSpec-Tech/Agent-Room)
 
-### topo-mapper — site contours
+### Topo-mapper, site contours
 Contours for any site in India, without waiting for a survey to get started.
-
-### perspec matlib — material library *(in pilot)*
-A material library for architects and interior designers in India. Compare materials by look and cost inside SketchUp, then get the BOQ in one click.
-
-[getperspec.com/matlib](https://www.getperspec.com/matlib)
 
 ---
 
